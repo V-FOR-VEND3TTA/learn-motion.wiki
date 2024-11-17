@@ -15,6 +15,7 @@ We will cover modern animations using both vanilla JS and React.
 * Components
 * Motion Values
 * Hooks
+* 3 React + Motion projects
 * Guides
 * React Three Fiber
-
+* 3 React Three Fiber + Motion projects
