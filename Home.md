@@ -9,7 +9,7 @@ We will cover modern animations using both vanilla JS and React.
 * Guides
 * 3 ecommerce projects using Motion with vanilla JS
 
-### In Phase 2, we will cover hte following React.js concepts when using Motion
+### In Phase 2, we will cover the following React.js concepts when using Motion:
 * Introduction
 * Animation
 * Components
